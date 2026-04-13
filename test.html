@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-white">
+    <div class="flex h-screen">
+        <div class="hidden lg:flex lg:w-24 bg-white border-r border-gray-200 p-4 overflow-y-auto flex-col items-center">
+            <div class="mb-8">
+                <div class="flex flex-col items-center gap-2">
+                    <i class="fas fa-bars text-2xl"></i>
+                </div>
+            </div>
+            
+            <nav class="space-y-6 flex flex-col items-center w-full">
+                <li class="flex flex-col items-center gap-1 p-2 w-full rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-700 ">
+      <span class="w-5 h-5 flex-shrink-0">
+        <svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 0 24 24" width="20" fill="currentColor">
+          <path d="m11.485 2.143-8 4.8-2 1.2a1 1 0 001.03 1.714L3 9.567V20a2 2 0 002 2h5v-8h4v8h5a2 2 0 002-2V9.567l.485.29a1 1 0 001.03-1.714l-2-1.2-8-4.8a1 1 0 00-1.03 0Z"></path>
+        </svg>
+      </span>
+      <span class="font-medium text-[10px]">Home</span>
+    </li>
+                <li class="flex flex-col items-center gap-1 p-2 w-full rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-700 ">
+      <span class="w-5 h-5 flex-shrink-0">
+        <svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 0 24 24" width="20" fill="currentColor">
+          <path d="m13.467 1.19-8 4.7a5 5 0 00-.255 8.46 5 5 0 005.32 8.462l8-4.7a5 5 0 00.258-8.462 5 5 0 001.641-6.464l-.12-.217a5 5 0 00-6.844-1.78m5.12 2.79a2.999 2.999 0 01-1.067 4.107l-1.327.78a1 1 0 00.096 1.775l.943.423a3 3 0 01.288 5.323l-8 4.7a3 3 0 01-3.039-5.173l1.327-.78a1 1 0 00-.097-1.775l-.942-.423a3 3 0 01-.288-5.323l8-4.7a3 3 0 014.106 1.066ZM15 12l-5-3v6l5-3Z"></path>
+        </svg>
+      </span>
+      <span class="font-medium text-[10px]">Shorts</span>
+    </li>
+                <li class="flex flex-col items-center gap-1 p-2 w-full rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-700 ">
+      <span class="w-5 h-5 flex-shrink-0">
+        <svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 0 24 24" width="20" fill="currentColor">
+          <path d="M18 1H6a2 2 0 00-2 2h16a2 2 0 00-2-2Zm3 4H3a2 2 0 00-2 2v13a2 2 0 002 2h18a2 2 0 002-2V7a2 2 0 00-2-2ZM3 20V7h18v13H3Zm13-6.5L10 10v7l6-3.5Z"></path>
+        </svg>
+      </span>
+      <span class="font-medium text-[10px]">Subscriptions</span>
+    </li>
+                <li class="flex flex-col items-center w-full gap-1 p-2 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-700 ">
+      <span class="w-5 h-5 flex-shrink-0">
+        <svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 0 24 24" width="20" fill="currentColor">
+          <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm0 2a9 9 0 016.447 15.276 7 7 0 00-12.895 0A9 9 0 0112 3Zm0 2a4 4 0 100 8 4 4 0 000-8Zm0 2a2 2 0 110 4 2 2 0 010-4Zm-.1 9.001L11.899 16a5 5 0 014.904 3.61A8.96 8.96 0 0112 21a8.96 8.96 0 01-4.804-1.391 5 5 0 014.704-3.608Z"></path>
+        </svg>
+      </span>
+      <span class="font-medium text-[10px]">You</span>
+    </li>
+            </nav>
+        </div>
+
+        <div class="flex-1 flex flex-col">
+            <header class="bg-white border-b border-gray-200 px-6 py-3 flex items-center justify-between sticky top-0 z-10">
+                <div class="flex items-center gap-4 flex-1">
+                    <div class="flex items-center gap-2">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/YouTube_Logo_2017.svg/960px-YouTube_Logo_2017.svg.png" alt="YouTube" class="h-6">
+                    </div>
+                </div>
+                
+                <div class="flex-1 max-w-md mx-4">
+                    <div class="flex items-center bg-gray-100 rounded-full px-4 py-2 h-10">
+                        <input type="text" placeholder="Search" class="bg-transparent flex-1 outline-none text-sm">
+                        <button class="p-2 hover:bg-gray-200 rounded-full">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <div class="flex-1 overflow-y-auto">
+                <div class="px-6 py-4 border-b border-gray-200 bg-white">
+                    <div class="flex gap-6 overflow-x-auto scrollbar-hide pb-2">
+                        <button class="px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-300 rounded-full whitespace-nowrap">Trending</button>
+                        <button class="px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-300 rounded-full whitespace-nowrap">Music</button>
+                        <button class="px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-300 rounded-full whitespace-nowrap">Gaming</button>
+                        <button class="px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-300 rounded-full whitespace-nowrap">News</button>
+                        <button class="px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-300 rounded-full whitespace-nowrap">Sports</button>
+                        <button class="px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-300 rounded-full whitespace-nowrap">Learning</button>
+                    </div>
+                </div>
+
+                <div class="px-6 py-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mb-12">
+                        <div class=" group">
+                            <div class="bg-gray-300 rounded-lg w-full aspect-video group-hover:rounded-none transition-all"></div>
+                            <div class="flex gap-3 mt-3">
+                                <div class="w-10 h-10 rounded-full bg-gray-400 flex-shrink-0"></div>
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="font-semibold text-sm line-clamp-2 group-hover:text-gray-700">Video Title</h3>
+                                    <p class="text-xs text-gray-600">Channel Name</p>
+                                    <p class="text-xs text-gray-600">1M views  2 days ago</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class=" group">
+                            <div class="bg-gray-300 rounded-lg w-full aspect-video group-hover:rounded-none transition-all"></div>
+                            <div class="flex gap-3 mt-3">
+                                <div class="w-10 h-10 rounded-full bg-gray-400 flex-shrink-0"></div>
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="font-semibold text-sm line-clamp-2 group-hover:text-gray-700">Video Title</h3>
+                                    <p class="text-xs text-gray-600">Channel Name</p>
+                                    <p class="text-xs text-gray-600">1M views  2 days ago</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class=" group">
+                            <div class="bg-gray-300 rounded-lg w-full aspect-video group-hover:rounded-none transition-all"></div>
+                            <div class="flex gap-3 mt-3">
+                                <div class="w-10 h-10 rounded-full bg-gray-400 flex-shrink-0"></div>
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="font-semibold text-sm line-clamp-2 group-hover:text-gray-700">Video Title</h3>
+                                    <p class="text-xs text-gray-600">Channel Name</p>
+                                    <p class="text-xs text-gray-600">1M views  2 days ago</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class=" group">
+                            <div class="bg-gray-300 rounded-lg w-full aspect-video group-hover:rounded-none transition-all"></div>
+                            <div class="flex gap-3 mt-3">
+                                <div class="w-10 h-10 rounded-full bg-gray-400 flex-shrink-0"></div>
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="font-semibold text-sm line-clamp-2 group-hover:text-gray-700">Video Title</h3>
+                                    <p class="text-xs text-gray-600">Channel Name</p>
+                                    <p class="text-xs text-gray-600">1M views  2 days ago</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class=" group">
+                            <div class="bg-gray-300 rounded-lg w-full aspect-video group-hover:rounded-none transition-all"></div>
+                            <div class="flex gap-3 mt-3">
+                                <div class="w-10 h-10 rounded-full bg-gray-400 flex-shrink-0"></div>
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="font-semibold text-sm line-clamp-2 group-hover:text-gray-700">Video Title</h3>
+                                    <p class="text-xs text-gray-600">Channel Name</p>
+                                    <p class="text-xs text-gray-600">1M views  2 days ago</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class=" group">
+                            <div class="bg-gray-300 rounded-lg w-full aspect-video group-hover:rounded-none transition-all"></div>
+                            <div class="flex gap-3 mt-3">
+                                <div class="w-10 h-10 rounded-full bg-gray-400 flex-shrink-0"></div>
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="font-semibold text-sm line-clamp-2 group-hover:text-gray-700">Video Title</h3>
+                                    <p class="text-xs text-gray-600">Channel Name</p>
+                                    <p class="text-xs text-gray-600">1M views  2 days ago</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class=" group">
+                            <div class="bg-gray-300 rounded-lg w-full aspect-video group-hover:rounded-none transition-all"></div>
+                            <div class="flex gap-3 mt-3">
+                                <div class="w-10 h-10 rounded-full bg-gray-400 flex-shrink-0"></div>
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="font-semibold text-sm line-clamp-2 group-hover:text-gray-700">Video Title</h3>
+                                    <p class="text-xs text-gray-600">Channel Name</p>
+                                    <p class="text-xs text-gray-600">1M views  2 days ago</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-12">
+                        <div class="flex items-center gap-2 mb-6">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Youtube_shorts_icon.svg/1920px-Youtube_shorts_icon.svg.png" alt="Shorts" class="h-8">
+                            <h2 class="text-2xl font-bold">Shorts</h2>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                            <div class=" group">
+                                <div class="bg-gray-300 rounded-lg w-full aspect-[3/4] group-hover:rounded-none transition-all"></div>
+                                <div class="mt-3">
+                                    <h3 class="font-semibold text-sm line-clamp-2 group-hover:text-gray-700">Short Title</h3>
+                                    <p class="text-xs text-gray-600">Channel Name</p>
+                                    <p class="text-xs text-gray-600">500K views  1 day ago</p>
+                                </div>
+                            </div>
+
+                            <div class=" group">
+                                <div class="bg-gray-300 rounded-lg w-full aspect-[3/4] group-hover:rounded-none transition-all"></div>
+                                <div class="mt-3">
+                                    <h3 class="font-semibold text-sm line-clamp-2 group-hover:text-gray-700">Short Title</h3>
+                                    <p class="text-xs text-gray-600">Channel Name</p>
+                                    <p class="text-xs text-gray-600">500K views  1 day ago</p>
+                                </div>
+                            </div>
+
+                            <div class=" group">
+                                <div class="bg-gray-300 rounded-lg w-full aspect-[3/4] group-hover:rounded-none transition-all"></div>
+                                <div class="mt-3">
+                                    <h3 class="font-semibold text-sm line-clamp-2 group-hover:text-gray-700">Short Title</h3>
+                                    <p class="text-xs text-gray-600">Channel Name</p>
+                                    <p class="text-xs text-gray-600">500K views  1 day ago</p>
+                                </div>
+                            </div>
+
+                            <div class=" group">
+                                <div class="bg-gray-300 rounded-lg w-full aspect-[3/4] group-hover:rounded-none transition-all"></div>
+                                <div class="mt-3">
+                                    <h3 class="font-semibold text-sm line-clamp-2 group-hover:text-gray-700">Short Title</h3>
+                                    <p class="text-xs text-gray-600">Channel Name</p>
+                                    <p class="text-xs text-gray-600">500K views  1 day ago</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
